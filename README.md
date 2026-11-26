@@ -8,7 +8,7 @@
 
 - Go 1.26+
 - PostgreSQL、Redis（或按各子应用 Provider 配置）
-- 本地 `owl`、`owl-admin`、`owl-cms`、`owl-comment`、`owl-portal`、`owl-sms`、`owl-metrics`、`firefly/cloud`、`vlink` 源码（`go.mod` 已 `replace` 到同级目录）
+- 本地 `owl`、`owl-admin`、`owl-cms`、`owl-portal`、`owl-sms`、`owl-metrics`、`firefly/cloud`、`vlink` 源码（`go.mod` 已 `replace` 到同级目录）
 
 ## 目录结构
 
@@ -49,8 +49,7 @@ pnpm build  # 产物在本目录 dist/
 | 子应用 | 模块 | 职责 |
 |--------|------|------|
 | portal | owl-portal | 门户站点 |
-| cms | owl-cms | 内容管理 |
-| comment | owl-comment | 评论 |
+| cms | owl-cms | 内容管理（含评论互动） |
 | sms | owl-sms | 短信 |
 | firefly | firefly-cloud | 许可证、升级包等 |
 | metrics | owl-metrics | 指标分析 |
